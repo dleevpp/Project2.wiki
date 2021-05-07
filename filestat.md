@@ -7,8 +7,6 @@ text1과 text2 두 파일의 정보를 가져온다.
 
 ## 결과 예시
 ```
-성공시
-
 실패시
 File name text1 does not exist
 ```
