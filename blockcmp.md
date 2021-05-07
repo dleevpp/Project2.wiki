@@ -7,6 +7,5 @@ stat1과 stat2의 st_blksize를 비교해 어느 쪽이 더 큰지 혹은 서로
 ## 결과 예시
 ```
 block compare
-
 text1 is bigger
 ```
