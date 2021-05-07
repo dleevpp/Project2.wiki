@@ -7,6 +7,5 @@ text1과 text2 두 파일의 수정 시간 hour와 minute를 서로 비교하여
 ## 결과 예시
 ```
 time compare
-
 text1 is early
 ```
