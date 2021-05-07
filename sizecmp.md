@@ -7,5 +7,6 @@ text1과 text2 두 파일의 stat.st_size를 비교한다.
 
 ## 결과 예시
 ```
+size compare
 sizes are equal
 ```
