@@ -1,9 +1,8 @@
-## 정의
-### strcut stat 내부 의  time 을 가져오는 함수
+## 요약
+text1, text2 두 파일의 시간 정보를 가져오는 함수이다.
 
-st_atime 마지막 파일 접근 시간
+## 기능
+text1과 text2 두 파일의 stat 에서 last modification time 정보를 가져온다.
+만약 파일의 last modification time 이 NULL 일 경우 exit 해준다.
 
-st_mtime 마지막 파일 수정 시간
-
-st_ctime 마지막 상태 변경 시간
 
